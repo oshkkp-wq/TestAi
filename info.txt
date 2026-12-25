@@ -1,0 +1,3 @@
+Server IP: subctier.xyz
+Website: https://subctier.xyz
+(Idagdag dito ang rules, kits, paano magpa-test, at iba pa.)
